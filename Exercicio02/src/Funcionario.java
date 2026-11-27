@@ -8,11 +8,11 @@ public class Funcionario {
         this.salario = salario;
         this.taxa = taxa;
     }
-
-    public double salarioLiquido() {
-       return salario = salario - taxa;
+    public double salarioLiquido(double imposto) {
+       return salario = salario - imposto;
+       //(salario * (taxa / 100))
     }
-    public double aumentarSalario() {
-        return salario = salario * (taxa /100);
+    public double aumentarSalario(double taxa) {
+        return salario = salario + (salario * (taxa / 100));
     }
 }
