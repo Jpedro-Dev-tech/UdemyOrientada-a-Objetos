@@ -14,20 +14,20 @@ public class Main {
         System.out.print("Quantos funcioanrio serão registrado? ");
         func = input.nextInt();
         for (int i = 0; i <func; i++) {
-            System.out.println("Funcionario #" + i);
+            System.out.println("Funcionario #" + (i+1));
             System.out.print("ID: ");
             int id = input.nextInt();
             System.out.print("Nome: ");
             String nome = input.next();
+            input.nextLine();
             System.out.print("Salario: ");
-            String salario = input.next();
+            double salario = input.nextDouble();
             Funcionario funcionario = new Funcionario(nome, id, salario);
             list.add(funcionario);
         }
+        System.out.println("Lista de funcionarios: ");
         for (Funcionario funcionario: list) {
-            System.out.println("Lista de funcionarios: ");
-            System.out.println("ID: " + funcionario + "Nome: " + funcionario + "Salario: " + funcionario);
-            System.out.println(funcionario);
+            System.out.println(funcionario.toString());
         }
     }
 }

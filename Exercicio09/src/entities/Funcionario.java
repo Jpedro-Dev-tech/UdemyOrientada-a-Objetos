@@ -3,9 +3,9 @@ package entities;
 public class Funcionario {
     private String nome;
     private int id;
-    private String salario;
+    private double salario;
 
-    public Funcionario(String nome, int id, String salario) {
+    public Funcionario(String nome, int id, double salario) {
         this.nome = nome;
         this.id = id;
         this.salario = salario;
@@ -29,20 +29,19 @@ public class Funcionario {
         this.id = id;
     }
 
-    public String getSalario() {
+    public double getSalario() {
         return salario;
     }
 
-    public void setSalario(String salario) {
+    public void setSalario(double salario) {
         this.salario = salario;
     }
 
     @Override
     public String toString() {
-        return "Funcionario{" +
-                "nome='" + nome + '\'' +
+        return "Funcionario" +
                 ", id='" + id + '\'' +
-                ", salario='" + salario + '\'' +
-                '}';
+                "nome='" + nome + '\'' +
+                ", salario='" + salario + '\'';
     }
 }
