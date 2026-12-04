@@ -29,5 +29,14 @@ public class Main {
         for (Funcionario funcionario: list) {
             System.out.println(funcionario.toString());
         }
+        System.out.println("Digite o ID do funcionario que terá aumento salarial: ");
+        int id = input.nextInt();
+        for (Funcionario funcionario: list) {
+            if (id == funcionario.getId()) {
+                funcionario.setSalario(funcionario.getSalario()*1.1);
+                System.out.printf("Salário: R$ %.2f%n", funcionario.getSalario());
+            }
+        }
+        input.close();
     }
 }
