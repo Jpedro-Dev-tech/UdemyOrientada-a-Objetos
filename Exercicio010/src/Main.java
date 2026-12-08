@@ -8,22 +8,24 @@ public class Main {
 
         int n, poismaior;
         double  maior;
-        System.out.println("Quantos numeros vai digitar: ");
+        System.out.print("Quantos numeros vai digitar: ");
         n = sc.nextInt();
 
-        int[] vect = new int[n];
+        double[] vect = new double[n];
         for (int i = 0; i < n; i++) {
-            System.out.println("Digite um numero: ");
-            vect[i] = sc.nextInt();
+            System.out.print("Digite um numero: ");
+            vect[i] = sc.nextDouble();
             sc.nextLine();
         }
-        maior = 0;
+        maior = vect[0];
         poismaior = 0;
         for (int j=0; j<n; j++) {
             maior = Math.max(maior, vect[j]);
-            poismaior = Math.max(poismaior, vect[j]);
+            poismaior = (int) Math.max(poismaior, vect[j]);
+            poismaior = j;
         }
         System.out.println("MAIOR VALOR: " + maior);
-        System.out.println("POSICAO DO MAIOR VALOR: ");
+        System.out.println("POSICAO DO MAIOR VALOR: " +  poismaior);
+        sc.close();
     }
 }
