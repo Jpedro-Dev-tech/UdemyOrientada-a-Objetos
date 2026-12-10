@@ -21,7 +21,7 @@ public class Main {
         LocalDateTime d09 = LocalDateTime.parse("20/07/2022 01:30:32", fmt2);
 
         LocalDate d10 = LocalDate.of(2022, 07, 20);
-        LocalDateTime d11 = LocalDateTime.of(2022, 07, 20, 1, 30);
+        LocalDateTime d11 = LocalDateTime.of(2022, 07, 20, 1, 30, 00);
 
         System.out.println("d01 = " + d01.toString());
         System.out.println("d02 = " + d02.toString());
