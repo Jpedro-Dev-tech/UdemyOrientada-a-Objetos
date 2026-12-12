@@ -27,7 +27,7 @@ public class Main {
         LocalDateTime d08 = LocalDateTime.parse("2026-12-11T01:30:26");
         Instant d09 = Instant.parse("2026-12-11T01:30:26Z");
 
-        LocalDate r1 = LocalDate.ofInstant(d07, ZoneId.systemDefault());
+        LocalDate r1 = LocalDate.ofInstant(d09, ZoneId.systemDefault());
         LocalDateTime r2 = LocalDateTime.ofInstant(d09, ZoneId.of("Portugal"));
 
         System.out.println("r1 = " + r1.toString());
