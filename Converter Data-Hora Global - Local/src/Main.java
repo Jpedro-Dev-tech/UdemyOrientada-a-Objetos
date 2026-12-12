@@ -24,11 +24,14 @@ public class Main {
 public class Main {
     public static void main(String[] args) {
         LocalDate d07 = LocalDate.parse("2026-12-11");
-        LocalDate d08 = LocalDate.parse("2026-12-11T01:30:26");
+        LocalDateTime d08 = LocalDateTime.parse("2026-12-11T01:30:26");
         Instant d09 = Instant.parse("2026-12-11T01:30:26Z");
 
-        LocalDateTime r1 = LocalDateTime.parse("2026-12-11T01:30:26");
+        LocalDate r1 = LocalDate.ofInstant(d07, ZoneId.systemDefault());
+        LocalDateTime r2 = LocalDateTime.ofInstant(d09, ZoneId.of("Portugal"));
 
-        System.out.println("d07 = " + d07.toString());
+        System.out.println("r1 = " + r1.toString());
+        System.out.println("r2 = " + r2.toString());
+
     }
 }
