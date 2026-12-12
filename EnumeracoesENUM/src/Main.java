@@ -10,8 +10,21 @@ public class Main {
         System.out.println(order.toString());
 
         OrderStatus os1 = OrderStatus.DELIVERED;
-        OrderStatus os2 = OrderStatus.valueOf("DELIVERED");
-        System.out.println(os1.toString());
-        System.out.println(os2.toString());
+        OrderStatus os2 = OrderStatus.PROCESSING;
+        OrderStatus os3 = OrderStatus.PENDING_PAYMENT;
+        OrderStatus os4 = OrderStatus.SHIPPED;
+        OrderStatus va1 = OrderStatus.valueOf("DELIVERED");
+        OrderStatus va2 = OrderStatus.valueOf("PENDING_PAYMENT");
+        OrderStatus va3 = OrderStatus.valueOf("PROCESSING");
+        OrderStatus va4 = OrderStatus.valueOf("SHIPPED");
+        System.out.println(os1);
+        System.out.println(os2);
+        System.out.println(os3);
+        System.out.println(os4);
+        IO.println("--------------------");
+        System.out.println(va1);
+        System.out.println(va2);
+        System.out.println(va3);
+        System.out.println(va4);
     }
 }
