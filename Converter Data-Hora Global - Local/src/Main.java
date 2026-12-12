@@ -2,7 +2,7 @@ import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
-
+/*
 public class Main {
     public static void main(String[] args) {
         LocalDate d04 = LocalDate.parse("2026-12-09");
@@ -18,5 +18,17 @@ public class Main {
         System.out.println("r2 = " + r2.toString());
         System.out.println("r3 = " + r3.toString());
         System.out.println("r4 = " + r4.toString());
+    }
+}*/
+
+public class Main {
+    public static void main(String[] args) {
+        LocalDate d07 = LocalDate.parse("2026-12-11");
+        LocalDate d08 = LocalDate.parse("2026-12-11T01:30:26");
+        Instant d09 = Instant.parse("2026-12-11T01:30:26Z");
+
+        LocalDateTime r1 = LocalDateTime.parse("2026-12-11T01:30:26");
+
+        System.out.println("d07 = " + d07.toString());
     }
 }
