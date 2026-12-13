@@ -16,9 +16,6 @@ public class HourContract {
     public HourContract() {
 
     }
-    public Double totalValue() {
-        return valuePerHour * hours;
-    }
 
     public Date getDate() {
         return date;
@@ -42,5 +39,8 @@ public class HourContract {
 
     public void setHours(Integer hours) {
         this.hours = hours;
+    }
+    public Double totalValue() {
+        return valuePerHour * hours;
     }
 }
