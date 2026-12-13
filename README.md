@@ -63,6 +63,7 @@ Entre as práticas desenvolvidas neste repositório estão:
 -   Atualização de salário com aplicação de percentual de aumento.
 -   Percurso de coleções utilizando `for-each`.
 -   Data Hora e manipulação de datas com `LocalDate` e `DateTimeFormatter`.
+-   Design de classes com atributos, métodos e construtores com UML.
 
 > Os exercícios são organizados por etapas e podem ser ampliados
 > conforme novos conteúdos forem estudados.
