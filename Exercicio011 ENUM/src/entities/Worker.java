@@ -72,7 +72,6 @@ public class Worker {
         double sum = baseSalary;
         Calendar cal  = Calendar.getInstance();
         for(HourContract contract : contracts) {
-            cal.setTime(contract.getDate());
             int c_year = cal.get(Calendar.YEAR);
             int c_month = cal.get(Calendar.MONTH);
             if(year == c_year && month == c_month) {
