@@ -1,8 +1,7 @@
 package entities;
 
-import entities.enums.WorkerLevel;
+import enums.WorkerLevel;
 
-import java.time.Year;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
