@@ -73,7 +73,10 @@ Entre as práticas desenvolvidas neste repositório estão:
 Os exercícios estão separados em diretórios próprios, conforme sua
 evolução:
 -   `Calculos com DataHora`
-    `Converter DataHora Global para Local`
+-   `Converter DataHora Global para Local`
+-   `DataHoraJava`
+-   `Enumeracoes`
+-   `Manipulando Date com Calendar`
 -   `Exercicio01`
 -   `Exercicio02`
 -   `Exercicio03`
