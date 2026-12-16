@@ -86,7 +86,8 @@ evolução:
 -   `Exercicio08`
 -   `Exercicio09`
 -   `Exercicio010`
--   `Exercicio011`
+-   `Exercicio011 ENUM`
+-   `Exercicio012 ENUM`
 
 A estrutura interna de cada exercício pode variar de acordo com a
 proposta.
