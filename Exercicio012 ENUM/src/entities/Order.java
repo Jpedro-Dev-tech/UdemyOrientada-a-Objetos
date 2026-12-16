@@ -31,4 +31,14 @@ public class Order {
     public void setStatus(OrderStatus status) {
         this.status = status;
     }
+
+    public void addItem(OrderItem item) {
+        addItem(item);
+    }
+    public void removeItem(OrderItem item) {
+        removeItem(item);
+    }
+    public Double total() {
+
+    }
 }
