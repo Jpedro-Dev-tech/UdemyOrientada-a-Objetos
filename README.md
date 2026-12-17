@@ -34,6 +34,7 @@ Java.
     subclasse, de um comportamento herdado.
 -   **`this`:** referência ao próprio objeto.
 -   **`toString()`:** representação textual dos objetos.
+-   **Upcasting e Downcasting:** conversão entre tipos de referência em uma hierarquia de classes.
 
 ### Estruturas e recursos da linguagem
 
