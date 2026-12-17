@@ -88,6 +88,7 @@ evolução:
 -   `Exercicio010`
 -   `Exercicio011 ENUM`
 -   `Exercicio012 ENUM`
+-   `Upcasting e Downcasting`
 
 A estrutura interna de cada exercício pode variar de acordo com a
 proposta.
