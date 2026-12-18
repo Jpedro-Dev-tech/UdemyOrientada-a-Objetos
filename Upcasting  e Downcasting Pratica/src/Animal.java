@@ -2,7 +2,7 @@ import javax.swing.*;
 
 public class Animal {
     private String nome;
-    public void fazBarulho(){
-        System.out.println("miau");
+        public void emitirSom() {
+            System.out.println("Emitindo som");
     }
 }
