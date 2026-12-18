@@ -91,9 +91,37 @@ evolução:
 -   `Exercicio012 ENUM`
 -   `Upcasting e Downcasting`
 
+-----
+## Fluxo de execução do Upcasting e Downcasting
+1. Instanciação
+
+new Cachorro(...)
+
+Criação do objeto Cachorro.
+2. Upcasting
+
+   Animal animal = cachorro;
+
+   Referência da classe pai apontando para o objeto filho.
+3. Verificação
+
+   animal instanceof Cachorro
+
+   Verifica o tipo real do objeto.
+4. Downcasting
+
+   Cachorro c = (Cachorro) animal;
+
+   Conversão explícita da referência.
+5. Acesso aos métodos
+
+   c.getPorte()
+
+   Acesso aos métodos específicos da classe Cachorro.`
+
 A estrutura interna de cada exercício pode variar de acordo com a
 proposta.
-
+---
 ## 🎯 Objetivo
 
 Consolidar os fundamentos da linguagem Java e desenvolver a capacidade
