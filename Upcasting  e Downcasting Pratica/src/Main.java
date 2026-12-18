@@ -1,5 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        Animal animal = new Animal();
+        Cachorro cachorro = new Cachorro("Rex", "Pastor Alemão", 3, "Grande");
+        //Upcasting
+        Animal animal = cachorro;
     }
 }
