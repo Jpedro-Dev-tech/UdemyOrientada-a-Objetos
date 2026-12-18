@@ -3,7 +3,7 @@ public class Main {
         Cachorro cachorro = new Cachorro("Rex", "Pastor Alemão", 3, "Grande");
         //Upcasting
         Animal animal = cachorro;
-
+        //Downcasting
         if (animal instanceof Cachorro) {
             Cachorro c = (Cachorro) animal;
             System.out.println(c.getNome());
