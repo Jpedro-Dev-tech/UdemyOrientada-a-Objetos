@@ -3,5 +3,13 @@ public class Main {
         Cachorro cachorro = new Cachorro("Rex", "Pastor Alemão", 3, "Grande");
         //Upcasting
         Animal animal = cachorro;
+
+        if (animal instanceof Cachorro) {
+            Cachorro c = (Cachorro) animal;
+            System.out.println(c.getNome());
+            System.out.println(c.getRaca());
+            System.out.println(c.getIdade());
+            System.out.println(c.getPorte());
+        }
     }
 }
