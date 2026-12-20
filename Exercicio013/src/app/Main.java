@@ -21,7 +21,7 @@ public class Main {
             System.out.println("Preço: ");
             int preco = sc.nextInt();
             System.out.println("Taxa alfandegário");
-            int taxa = sc.nextInt();
+            Double taxa = sc.nextDouble();
         }
     }
 }
