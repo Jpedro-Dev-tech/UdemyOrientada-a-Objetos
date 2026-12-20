@@ -1,3 +1,5 @@
+package entities;
+
 import java.util.Date;
 
 public class ProdutoUsado {
@@ -28,5 +30,4 @@ public class ProdutoUsado {
                 "DataDeFabricacao=" + DataDeFabricacao +
                 '}';
     }
-
 }
