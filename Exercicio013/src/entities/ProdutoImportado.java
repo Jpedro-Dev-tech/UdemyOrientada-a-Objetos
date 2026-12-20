@@ -1,35 +1,37 @@
 package entities;
 
 public class ProdutoImportado extends  Produto {
-    private Double TaxaAduaneira;
-
+    private Double taxaAduaneira;
     public ProdutoImportado() {
     }
 
-    public ProdutoImportado(Double taxaAduaneira) {
-        TaxaAduaneira = taxaAduaneira;
+    public ProdutoImportado(Double taxaAduaneira, String nome, Double preco) {
+        super();
+        this.taxaAduaneira = taxaAduaneira;
     }
 
     public Double getTaxaAduaneira() {
-        return TaxaAduaneira;
+        return taxaAduaneira;
     }
 
     public void setTaxaAduaneira(Double taxaAduaneira) {
-        TaxaAduaneira = taxaAduaneira;
+        this.taxaAduaneira = taxaAduaneira;
     }
-
-    public String etiquetaDePreco(String preco) {
-        return preco;
+    @Override
+    public String etiquetaDePreco() {
+        return "Nome" + getNome()
+                + "Preco" + getPreco()
+                + "Taxa alfandegária" + getTaxaAduaneira();
     }
 
     public Double precoTotal(Double preco) {
-        return preco * TaxaAduaneira;
+        return preco + taxaAduaneira;
     }
 
     @Override
     public String toString() {
         return "ProdutoImportado{" +
-                "TaxaAduaneira=" + TaxaAduaneira +
+                "TaxaAduaneira=" + taxaAduaneira +
                 '}';
     }
 }

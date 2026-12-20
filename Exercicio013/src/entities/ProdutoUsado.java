@@ -3,31 +3,35 @@ package entities;
 import java.util.Date;
 
 public class ProdutoUsado extends  Produto {
-    private Date DataDeFabricacao;
+    private Date dataDeFabricacao;
 
     public ProdutoUsado() {
 
     }
 
-    public ProdutoUsado(Date dataDeFabricacao) {
-        DataDeFabricacao = dataDeFabricacao;
+    public ProdutoUsado(Date dataDeFabricacao, String  nome, Double preco) {
+        super(nome, preco);
+        this.dataDeFabricacao = dataDeFabricacao;
     }
 
     public Date getDataDeFabricacao() {
-        return DataDeFabricacao;
+        return dataDeFabricacao;
     }
 
     public void setDataDeFabricacao(Date dataDeFabricacao) {
-        DataDeFabricacao = dataDeFabricacao;
+        this.dataDeFabricacao = dataDeFabricacao;
     }
-    public String etiquetaDePreco(String preco) {
-        return preco;
+    @Override
+    public String etiquetaDePreco() {
+       return "Nome" + getNome()
+               + "Preço" + getPreco()
+               + "Data de Fabricação" +  getDataDeFabricacao();
     }
 
     @Override
     public String toString() {
         return "ProdutoUsado{" +
-                "DataDeFabricacao=" + DataDeFabricacao +
+                "DataDeFabricacao=" + dataDeFabricacao +
                 '}';
     }
 }
