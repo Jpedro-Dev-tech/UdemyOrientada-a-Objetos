@@ -23,15 +23,17 @@ public class ProdutoUsado extends  Produto {
     }
     @Override
     public String etiquetaDePreco() {
-       return "Nome" + getNome()
-               + "Preço" + getPreco()
-               + "Data de Fabricação" +  getDataDeFabricacao();
+       return "Nome " + getNome()
+               + "Preço " + getPreco()
+               + "Data de Fabricação " +  getDataDeFabricacao();
     }
 
     @Override
     public String toString() {
-        return "ProdutoUsado{" +
-                "DataDeFabricacao=" + dataDeFabricacao +
+        return "ProdutoUsado{"
+                + " Nome=" + getNome()
+                + ", Preco=" + getPreco()
+                + "DataDeFabricacao=" + dataDeFabricacao +
                 '}';
     }
 }
