@@ -1,5 +1,7 @@
 package app;
 
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 import java.util.Scanner;
 
@@ -8,6 +10,7 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
         Locale .setDefault(Locale.US);
+        DateTimeFormatter data = DateTimeFormatter.ofPattern("dd/MM/yyyy");
         int produto;
         System.out.println("Digite o número de produtos: ");
         produto = sc.nextInt();
@@ -23,6 +26,9 @@ public class Main {
             sc.nextLine();
             System.out.println("Taxa alfandegário");
             Double taxa = sc.nextDouble();
+            sc.nextLine();
+            System.out.println("Data de fabricação (dd/MM/yyyy):");
+            LocalDate dataFabricacao = LocalDate.parse(sc.nextLine(), data);
         }
     }
 }
