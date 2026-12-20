@@ -1,6 +1,6 @@
 package entities;
 
-public class ProdutoImportado {
+public class ProdutoImportado extends  Produto {
     private Double TaxaAduaneira;
 
     public ProdutoImportado() {

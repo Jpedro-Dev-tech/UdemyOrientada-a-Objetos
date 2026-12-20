@@ -2,7 +2,7 @@ package entities;
 
 import java.util.Date;
 
-public class ProdutoUsado {
+public class ProdutoUsado extends  Produto {
     private Date DataDeFabricacao;
 
     public ProdutoUsado() {
