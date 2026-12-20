@@ -35,6 +35,7 @@ Java.
 -   **`this`:** referência ao próprio objeto.
 -   **`toString()`:** representação textual dos objetos.
 -   **Upcasting e Downcasting:** conversão entre tipos de referência em uma hierarquia de classes.
+-   **Classes abstratas**
 
 ### Estruturas e recursos da linguagem
 
