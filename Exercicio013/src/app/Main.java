@@ -19,7 +19,8 @@ public class Main {
             String dados = sc.next();
             sc.nextLine();
             System.out.println("Preço: ");
-            int preco = sc.nextInt();
+            Double preco = sc.nextDouble();
+            sc.nextLine();
             System.out.println("Taxa alfandegário");
             Double taxa = sc.nextDouble();
         }
