@@ -29,4 +29,12 @@ public class Produto {
     public String etiquetaDePreco() {
         return preco.toString();
     }
+
+    @Override
+    public String toString() {
+        return "Produto{" +
+                "nome='" + nome + '\'' +
+                ", preco=" + preco +
+                '}';
+    }
 }
