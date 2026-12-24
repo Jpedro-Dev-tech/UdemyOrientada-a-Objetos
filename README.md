@@ -36,6 +36,8 @@ Java.
 -   **`toString()`:** representação textual dos objetos.
 -   **Upcasting e Downcasting:** conversão entre tipos de referência em uma hierarquia de classes.
 -   **Classes abstratas**
+-   **Exceções e tratamento de erros:** captura e tratamento de situações
+    inesperadas durante a execução do programa.
 
 ### Estruturas e recursos da linguagem
 
