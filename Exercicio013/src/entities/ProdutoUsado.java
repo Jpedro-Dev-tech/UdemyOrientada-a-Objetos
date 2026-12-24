@@ -1,24 +1,25 @@
 package entities;
 
+import java.time.LocalDate;
 import java.util.Date;
 
 public class ProdutoUsado extends  Produto {
-    private Date dataDeFabricacao;
+    private LocalDate dataDeFabricacao;
+
+    public ProdutoUsado(String nome, double preco, LocalDate date) {
+        super(nome, preco);
+        this.dataDeFabricacao = date;
+    }
 
     public ProdutoUsado() {
 
     }
 
-    public ProdutoUsado(Date dataDeFabricacao, String  nome, Double preco) {
-        super(nome, preco);
-        this.dataDeFabricacao = dataDeFabricacao;
-    }
-
-    public Date getDataDeFabricacao() {
+    public LocalDate getDataDeFabricacao() {
         return dataDeFabricacao;
     }
 
-    public void setDataDeFabricacao(Date dataDeFabricacao) {
+    public void setDataDeFabricacao(LocalDate dataDeFabricacao) {
         this.dataDeFabricacao = dataDeFabricacao;
     }
     @Override

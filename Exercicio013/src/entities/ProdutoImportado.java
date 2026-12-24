@@ -2,11 +2,11 @@ package entities;
 
 public class ProdutoImportado extends  Produto {
     private Double taxaAduaneira;
-    public ProdutoImportado() {
+    public ProdutoImportado(String nome, double preco, double customsFee) {
     }
 
-    public ProdutoImportado(Double taxaAduaneira, String nome, Double preco) {
-        super();
+    public ProdutoImportado(double taxaAduaneira, String nome, double preco) {
+        super(nome,  preco);
         this.taxaAduaneira = taxaAduaneira;
     }
 
