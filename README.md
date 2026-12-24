@@ -93,6 +93,7 @@ evolução:
 -   `Exercicio011 ENUM`
 -   `Exercicio012 ENUM`
 -   `Upcasting e Downcasting`
+-   `Tratamento de Exceções try catch`
 
 -----
 ## Fluxo de execução do Upcasting e Downcasting
