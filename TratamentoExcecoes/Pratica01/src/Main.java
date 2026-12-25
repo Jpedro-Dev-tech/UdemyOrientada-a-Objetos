@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n1 = 10;
+        int n2 = 0;
+        int resultado = 0;
+        try {
+            resultado = n1 / n2;
+            System.out.println("Resultado: " + resultado);
+        }
+        catch (ArithmeticException e) {
+            System.out.println("Não é possível dividir por zero!");
+        }
+        finally {
+            System.out.println("Operação finalizada!");
+        }
+    }
+}
