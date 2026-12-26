@@ -22,4 +22,14 @@ public class Main {
     public static void main(String[] args) {
 
     }
+    Scanner input = new Scanner(System.in);
+    public static void validarIdade(int idade) {
+        if (idade < 18) {
+            throw new IllegalArgumentException(
+                    "A idade deve ser maior ou igual a 18"
+            );
+        }
+
+        System.out.println("Idade válida!");
+    }
 }
