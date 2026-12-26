@@ -48,6 +48,30 @@ public class Conta {
         this.numero = numero;
     }
 
+    public void sacar(Double valor) {
+        try {
+            if (valor > 0 && valor <= saldo) {
+                System.out.println("Saque realizado com sucesso!");
+                validarSaque(valor);
+                saldo -= valor;
+            }
+        }
+        catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        }
+    }
+    public void validarSaque(Double valor) {
+        if (valor == null || valor <= 0) {
+            throw new IllegalArgumentException("Erro de saque: Valor inválido");
+        }
+        if (valor > getLimiteDeSaque()) {
+            throw new IllegalArgumentException("Erro de saque: A quantia excede o limite de saque");
+        }
+        if (valor > getSaldo()) {
+            throw new IllegalArgumentException("Erro de saque: Saldo insuficiente");
+        }
+    }
+
     @Override
     public String toString() {
         return "Conta" +
