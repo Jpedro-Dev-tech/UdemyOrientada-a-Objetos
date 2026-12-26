@@ -22,15 +22,15 @@ public class Main {
         System.out.print("Limite de saque: ");
         double limiteDeSaque = sc.nextDouble();
 
-        Conta acc = new Conta(numero, titular, saldo,limiteDeSaque);
+        Conta conta = new Conta(numero, titular, saldo,limiteDeSaque);
 
         System.out.println();
         System.out.print("Informe uma quantia para sacar: ");
         double valor = sc.nextDouble();
 
         try {
-            acc.getLimiteDeSaque();
-            System.out.printf("Novo saldo: %.2f%n", acc.getSaldo());
+            conta.sacar(valor);
+            System.out.printf("Novo saldo: %.2f%n", conta.getSaldo());
         }
         catch (IllegalArgumentException e) {
             System.out.println(e.getMessage());
