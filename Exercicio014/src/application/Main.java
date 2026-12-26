@@ -13,20 +13,20 @@ public class Main {
 
         System.out.println("Informe os dados da conta");
         System.out.print("Numero: ");
-        int number = sc.nextInt();
+        int numero = sc.nextInt();
         System.out.print("Titular: ");
         sc.nextLine();
-        String holder = sc.nextLine();
+        String titular = sc.nextLine();
         System.out.print("Saldo inicial: ");
-        double balance = sc.nextDouble();
+        double saldo = sc.nextDouble();
         System.out.print("Limite de saque: ");
-        double withdrawLimit = sc.nextDouble();
+        double limiteDeSaque = sc.nextDouble();
 
-        Conta acc = new Conta(number, holder, balance, withdrawLimit);
+        Conta acc = new Conta(numero, titular, saldo,limiteDeSaque);
 
         System.out.println();
         System.out.print("Informe uma quantia para sacar: ");
-        double amount = sc.nextDouble();
+        double valor = sc.nextDouble();
 
         try {
             acc.getLimiteDeSaque();
