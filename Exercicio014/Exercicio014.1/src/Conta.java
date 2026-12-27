@@ -46,7 +46,15 @@ public class Conta {
         this.limiteDeSaque = limiteDeSaque;
     }
 
-    public void sacar(Double saldo) {
-        this.saldo -= saldo;
+    public void sacar(Double valor) {
+       valor -= saldo;
+    }
+    public void validarSaque(Double valor) {
+        if (valor > getLimiteDeSaque()) {
+            throw new RuntimeException("Erro de saque: A quantia excede o limite de saque");
+        }
+        if (valor > getSaldo()) {
+            throw new RuntimeException("Erro de saque: Saldo insuficiente");
+        }
     }
 }
