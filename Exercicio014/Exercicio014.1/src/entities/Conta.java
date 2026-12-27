@@ -52,12 +52,8 @@ public class Conta {
     }
 
     public void sacar(Double valor) {
-        if (valor == null || valor <= 0) {
-            System.out.println("Digite um valor valido!");
-        }else{
             validarSaque(valor);
             saldo -= valor;
-        }
     }
     public void validarSaque(Double valor) {
         if (valor == null || valor <= 0) {
@@ -65,6 +61,9 @@ public class Conta {
         }
         if (valor > getSaldo()) {
             throw new RuntimeException("Erro de saque: Saldo insuficiente");
+        }
+        if (valor > getLimiteDeSaque()) {
+            throw new RuntimeException("Erro de saque: A quantia excede o limite de saque");
         }
     }
 }
