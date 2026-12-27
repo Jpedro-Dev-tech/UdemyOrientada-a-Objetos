@@ -45,4 +45,8 @@ public class Conta {
     public void setLimiteDeSaque(Double limiteDeSaque) {
         this.limiteDeSaque = limiteDeSaque;
     }
+
+    public void sacar(Double saldo) {
+        this.saldo -= saldo;
+    }
 }
