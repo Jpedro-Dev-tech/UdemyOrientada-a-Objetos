@@ -1,3 +1,5 @@
+package entities;
+
 public class Conta {
     private int numero;
     private String titular;
@@ -41,17 +43,25 @@ public class Conta {
     public Double getLimiteDeSaque() {
         return limiteDeSaque;
     }
+    public void depositar(Double valorDepositado) {
+        saldo += valorDepositado;
+    }
 
     public void setLimiteDeSaque(Double limiteDeSaque) {
         this.limiteDeSaque = limiteDeSaque;
     }
 
     public void sacar(Double valor) {
-       valor -= saldo;
+        if (valor == null || valor <= 0) {
+            System.out.println("Digite um valor valido!");
+        }else{
+            validarSaque(valor);
+            saldo -= valor;
+        }
     }
     public void validarSaque(Double valor) {
-        if (valor > getLimiteDeSaque()) {
-            throw new RuntimeException("Erro de saque: A quantia excede o limite de saque");
+        if (valor == null || valor <= 0) {
+            throw new RuntimeException("Digite valor valido!");
         }
         if (valor > getSaldo()) {
             throw new RuntimeException("Erro de saque: Saldo insuficiente");

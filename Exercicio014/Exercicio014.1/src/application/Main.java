@@ -1,3 +1,6 @@
+package application;
+import entities.Conta;
+
 import java.util.Locale;
 import java.util.Scanner;
 
