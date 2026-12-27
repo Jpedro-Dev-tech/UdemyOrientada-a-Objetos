@@ -43,12 +43,15 @@ public class Conta {
     public Double getLimiteDeSaque() {
         return limiteDeSaque;
     }
-    public void depositar(Double valorDepositado) {
-        saldo += valorDepositado;
-    }
 
     public void setLimiteDeSaque(Double limiteDeSaque) {
         this.limiteDeSaque = limiteDeSaque;
+    }
+
+    public void depositar(Double valorDepositado) {
+        if (valorDepositado  == null || valorDepositado <= 0) {
+            saldo += valorDepositado;
+        }
     }
 
     public void sacar(Double valor) {
@@ -59,7 +62,7 @@ public class Conta {
         if (valor == null || valor <= 0) {
             throw new RuntimeException("Digite valor valido!");
         }
-        if (valor > getSaldo()) {
+        if (valor < getSaldo()) {
             throw new RuntimeException("Erro de saque: Saldo insuficiente");
         }
         if (valor > getLimiteDeSaque()) {
