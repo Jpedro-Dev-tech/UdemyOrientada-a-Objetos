@@ -38,6 +38,8 @@ Java.
 -   **Classes abstratas**
 -   **Exceções e tratamento de erros:** captura e tratamento de situações
     inesperadas durante a execução do programa.
+-   **Lendo arvivos texto com classes `File`, `Scanner` :** leitura de dados a
+      partir de arquivos externos.
 
 ### Estruturas e recursos da linguagem
 

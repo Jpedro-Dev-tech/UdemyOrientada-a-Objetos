@@ -50,6 +50,8 @@ public class Conta {
 
     public void depositar(Double valorDepositado) {
         if (valorDepositado  == null || valorDepositado <= 0) {
+            throw new IllegalArgumentException("Insira um valor valido");
+        }else{
             saldo += valorDepositado;
         }
     }
@@ -60,13 +62,13 @@ public class Conta {
     }
     public void validarSaque(Double valor) {
         if (valor == null || valor <= 0) {
-            throw new RuntimeException("Digite valor valido!");
+            throw new IllegalArgumentException("Digite valor valido!");
         }
-        if (valor < getSaldo()) {
-            throw new RuntimeException("Erro de saque: Saldo insuficiente");
+        if (valor > getSaldo()) {
+            throw new IllegalArgumentException("Erro de saque: Saldo insuficiente");
         }
         if (valor > getLimiteDeSaque()) {
-            throw new RuntimeException("Erro de saque: A quantia excede o limite de saque");
+            throw new IllegalArgumentException("Erro de saque: A quantia excede o limite de saque");
         }
     }
 }

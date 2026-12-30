@@ -26,7 +26,7 @@ public class Main {
         System.out.print("Informe a quantia para saque: ");
         double quantia = sc.nextDouble();
         try {
-            conta.sacar(saldo);
+            conta.sacar(quantia);
             System.out.printf("Novo saldo: %.2f%n", conta.getSaldo());
         }
         catch (IllegalArgumentException e){
