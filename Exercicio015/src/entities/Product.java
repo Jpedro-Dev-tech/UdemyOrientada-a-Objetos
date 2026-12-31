@@ -14,12 +14,12 @@ public class Product {
         this.price = price;
     }
 
-    public String getProduct() {
+    public String getName() {
         return name;
     }
 
-    public void setProduct(String product) {
-        this.name = product;
+    public void setName(String name) {
+        this.name = name;
     }
 
     public Integer getQuantity() {
