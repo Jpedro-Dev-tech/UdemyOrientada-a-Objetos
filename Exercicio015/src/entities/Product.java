@@ -1,23 +1,25 @@
+package entities;
+
 public class Product {
-    private String product;
+    private String name;
     private Integer quantity;
     private Double price;
 
     public Product() {
     }
 
-    public Product(String product, Integer quantity, Double price) {
-        this.product = product;
+    public Product(String name, Integer quantity, Double price) {
+        this.name = name;
         this.quantity = quantity;
         this.price = price;
     }
 
     public String getProduct() {
-        return product;
+        return name;
     }
 
     public void setProduct(String product) {
-        this.product = product;
+        this.name = product;
     }
 
     public Integer getQuantity() {
